@@ -1,2 +1,2 @@
 # HTML-Assignments
-Web fundamental projects 
+Web fundamental projects
